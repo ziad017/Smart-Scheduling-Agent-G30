@@ -5,3 +5,5 @@ Job Shop Scheduling Problem (JSP) Solver comparing Backtracking Search, Genetic 
 1. Install dependencies: pip install -r requirements.txt
 2. Run the GUI: streamlit run src/main.py
 3. Run benchmarks: python src/benchmark.py
+
+## GitHub Link: https://github.com/ziad017/Smart-Scheduling-Agent-G30
