@@ -9,11 +9,9 @@ from core import (
     validate_schedule
 )
 
-from benchmark import (
-    temporary_backtracking,
-    temporary_genetic,
-    temporary_memetic
-)
+from backtracking import solve_backtracking
+from genetic import solve_genetic
+from memetic import solve_memetic
 
 
 def create_manual_instance(num_jobs, num_machines):
@@ -155,10 +153,10 @@ def main():
         st.subheader("Algorithm Selection")
 
         algorithm_options = {
-            "Backtracking": temporary_backtracking,
-            "Genetic Algorithm": temporary_genetic,
-            "Memetic Algorithm": temporary_memetic
-        }
+    "Backtracking": solve_backtracking,
+    "Genetic Algorithm": solve_genetic,
+    "Memetic Algorithm": solve_memetic
+}
 
         selected_algorithm = st.selectbox(
             "Choose an Algorithm",

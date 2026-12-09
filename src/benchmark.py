@@ -14,6 +14,10 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import pandas as pd
 
+from backtracking import solve_backtracking
+from genetic import solve_genetic
+from memetic import solve_memetic
+
 from core import (
     generate_instance,
     validate_instance,
@@ -152,9 +156,9 @@ def temporary_memetic(instance):
 # ---------------------------------------------------------
 
 ALGORITHMS = {
-    "Backtracking (TEMP)": temporary_backtracking,
-    "Genetic (TEMP)": temporary_genetic,
-    "Memetic (TEMP)": temporary_memetic
+    "Backtracking": solve_backtracking,
+    "Genetic Algorithm": solve_genetic,
+    "Memetic Algorithm": solve_memetic
 }
 
 
